@@ -1,0 +1,8 @@
+﻿Copiar-capturas.ps1
+__pycache__/
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+.env
+.vscode/
